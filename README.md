@@ -1,15 +1,4 @@
-# AZ4C Campus Assignment, Level 5: a support agent with safe actions
 
-Welcome. This is the Level 5 assignment of AZ4C's campus drive. It should take **about 12 to 16 hours**, and you
-have **4 days** to submit it. You only need free tools: Python 3.10 or newer, Git and a GitHub account. An AI model is
-optional (a free local one with Ollama is enough).
-
-**An unfinished solution with clear reasoning can score more than a finished Level 1.** If you run out of time,
-submit what you have and explain what you would do next.
-
-> **Keep the `support` folder and its function names as they are.** Our hidden tests run your code through
-> them, so a renamed or moved folder can't be graded. Add your own files and modules around them. We grade
-> one problem: if you started another level first, delete that level's folder before you hand in.
 
 ## The problem
 
